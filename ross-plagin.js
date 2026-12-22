@@ -3545,10 +3545,6 @@
             }
             function _0x38c77f() {
                 var _0x47da59 = _0x4fe98f;
-                if (Lampa[_0x47da59(0x321)]['origin'] !== _0x47da59(0x315)) {
-                    Lampa[_0x47da59(0x2b6)]['show'](_0x47da59(0x2d3));
-                    return;
-                }
                 window['lampac_plugin'] = !![];
                 var _0x1df52c = {
                     type: 'video',
