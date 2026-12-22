@@ -3549,7 +3549,7 @@
                 var _0x1df52c = {
                     type: 'video',
                     version: _0x47da59(0x185),
-                    name: 'Cinema',
+                    name: 'Korin Cinema',
                     description: 'Плагин\x20для\x20просмотра\x20онлайн\x20сериалов\x20и\x20фильмов',
                     component: _0x47da59(0x157),
                     onContextMenu: function _0x1426dd(_0x5f1f52) {
@@ -3584,8 +3584,8 @@
                         });
                     },
                 };
-                (_0x2e12f1(_0x47da59(0x206), _0x47da59(0x24c)),
-                    _0x2e12f1('Cinema\x20-\x20Anime', 'spider/anime'),
+                (_0x2e12f1('Korin Cinema', _0x47da59(0x24c)),
+                    _0x2e12f1('Korin Cinema - Anime', 'spider/anime'),
                     (Lampa[_0x47da59(0x321)][_0x47da59(0x142)] = _0x1df52c),
                     Lampa[_0x47da59(0x2cd)][_0x47da59(0x274)]({
                         lampac_watch: {
